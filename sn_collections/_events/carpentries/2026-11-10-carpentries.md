@@ -143,7 +143,7 @@ Steps to prepare for the tutorial session:
       * Number of hours: 4
       * Number of cores: 1
       * Memory required: 8GB
-      * Optional Slurm Arguments: --reservation=Nov30_workshop
+      * Optional Slurm Arguments: `--reservation=Nov30_workshop`
       * Click the "Launch" button.
   * Wait a moment for the job card to update from "Queued" to "Running".
   * Please confirm that clicking on the "Connect to RStudio Server" button opens a new tab with the RStudio Server interface. 
@@ -167,7 +167,7 @@ Steps to prepare for the tutorial session:
       * Number of hours: 4
       * Number of cores: 1
       * Memory required: 8GB
-      * Optional Slurm Arguments: --reservation=Dec2_workshop
+      * Optional Slurm Arguments: `--reservation=Dec2_workshop`
       * Click the "Launch" button.
   * Wait a moment for the job card to update from "Queued" to "Running".
   * Please confirm that clicking on the "Connect to RStudio Server" button opens a new tab with the RStudio Server interface. 
