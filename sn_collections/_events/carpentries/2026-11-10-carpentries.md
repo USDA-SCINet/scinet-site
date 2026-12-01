@@ -157,7 +157,7 @@ Steps to prepare for the tutorial session:
 
 * **Login to Ceres Open OnDemand.** For more information on login procedures for web-based SCINet access, see the [SCINet access user guide](/guides/access/web-based-login). 
 
-* **RStudio Server:** 
+* **Launch RStudio Server:** 
   * Back on the main Ceres OOD tab, click on the top or side navigation bar: "Interactive Apps" > "RStudio Server".  
   * Fill the input fields with the following (input fields not listed below can be left at their default values):  
       * Account: `scinet_workshop2` 
@@ -171,3 +171,29 @@ Steps to prepare for the tutorial session:
       * Click the "Launch" button.
   * Wait a moment for the job card to update from "Queued" to "Running".
   * Please confirm that clicking on the "Connect to RStudio Server" button opens a new tab with the RStudio Server interface. 
+
+* **Load R packages**
+  All R packages needed for this workshop have been pre-installed in our shared workshop directory. To access them, you will update your R library paths using the `.libPaths()` function.
+
+  * Run the following command:
+    ```
+    .libPaths(c("/reference/workshops/carpentries_workshops/intro_R/R_packages", .libPaths()
+    ))
+    ``` 
+    {:.copy-code}
+  
+  * This adds the directory with pre-installed packages to the beginning of R's library search paths while also retaining access to your existing libraries. You can confirm that the directory has been added by running:
+    ```
+    .libPaths()
+    ``` 
+    {:.copy-code}
+
+  * To load the packages required for the remainder of the workshop:
+    ```
+    library(ggplot2)
+    library(dplyr)
+    library(tidyr)
+    ```
+    {:.copy-code}
+    
+  * Please note that the changes made here to `.libPaths()` only apply to the current R session. 
