@@ -172,7 +172,7 @@ Steps to prepare for the tutorial session:
   * Wait a moment for the job card to update from "Queued" to "Running".
   * Please confirm that clicking on the "Connect to RStudio Server" button opens a new tab with the RStudio Server interface. 
 
-* **Load R packages**
+* **Load R packages**  
   All R packages needed for this workshop have been pre-installed in our shared workshop directory. To access them, you will update your R library paths using the `.libPaths()` function.
 
   * Run the following command:
