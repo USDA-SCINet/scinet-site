@@ -43,9 +43,6 @@ subnav:
       - title: Coursera
         url: /training/coursera
         internal: true
-      - title: List of Free Trainings
-        url: /training/free-online-training
-        internal: true
       - title: Event Calendar
         url: /events
         internal: true
