@@ -3,6 +3,7 @@ title: Free Online Computational Training Resources
 description: course links for common training needs
 permalink: /training/free-online-training
 layout: page
+published: false
 
 sidenav_link: /training/resources
 sidenav_append: 

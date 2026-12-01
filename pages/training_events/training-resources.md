@@ -40,10 +40,10 @@ subnav:
     url: /training/coursera
     internal: true
     excerpt: "SCINet and the AI Center of Excellence are excited to provide training opportunities through Coursera. While many Coursera courses can be audited for free, ARS scientists and support staff can gain free access to a wider range of courses by applying for a 3-month SCINet-sponsored license. Successful completion of courses and specializations may result in widely recognized certificates and credentials."
-  - title: List of Free Virtual Trainings
-    url: /training/free-online-training
-    internal: true
-    excerpt: "<p>A list of free trainings available to SCINet users sorted by topic.  This is not an exhaustive list, but may help you get started.</p><p>We also have <a href='/training/access'>instructions on how to access the various learning platforms.</a></p>"
+#  - title: List of Free Virtual Trainings
+#    url: /training/free-online-training
+#    internal: true
+#    excerpt: "<p>A list of free trainings available to SCINet users sorted by topic.  This is not an exhaustive list, but may help you get started.</p><p>We also have <a href='/training/access'>instructions on how to access the various learning platforms.</a></p>"
 
 ---
 

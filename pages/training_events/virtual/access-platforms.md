@@ -3,6 +3,7 @@ title: How to Access Training on Different Platforms
 description: How to Access Training on Different Platforms
 permalink: /training/access
 layout: page
+published: false
 
 sidenav_link: /training/resources
 sidenav_append: 
