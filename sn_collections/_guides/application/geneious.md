@@ -69,7 +69,7 @@ You can still deactivate the license on the [geneious website](https://www.genei
    ![Geneious deactivate buttons]({{ images_path }}/geneious/beforedeactivate.png)
 3. Confirm your action.  
    ![Geneious Deactivate Confirmation]({{ images_path }}/geneious/confirmdeactivate.png)
-4. You will recieve a successful deactivation message.
+4. You will receive a successful deactivation message.
    ![Deactivated successfully]({{ images_path }}/geneious/afterdeactivate.png)
 
 
