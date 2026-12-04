@@ -166,7 +166,7 @@ sbatch repeats.sl
 
 * Use RepeatModeler on your genome especially if no curated repeat libriary exists in the species.
 * Mask the genome before gene prediction with tools like BRAKER or Augustus to avoid false gene calls in repetitive regions.
-* Softmasking prefered over hard masking.
+* Softmasking preferred over hard masking.
 * Visualize repeat annotations alongside genes in JBrowse2 to better understand genome structure.
 
 </li> 

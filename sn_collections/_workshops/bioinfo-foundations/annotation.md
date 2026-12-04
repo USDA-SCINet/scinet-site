@@ -380,7 +380,7 @@ sbatch 00_Scripts/02_braker.sl
 
 * Mask the genome before running gene prediction with tools like BRAKER or Augustus to avoid false gene calls in repetitive regions.
 
-* Softmasking is prefered over hard masking.
+* Softmasking is preferred over hard masking.
 
 * Visualize repeat annotations alongside genes in JBrowse2 to better understand genome structure.
 
