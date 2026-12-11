@@ -84,8 +84,9 @@ Once your Step installation is complete, see [After Step Installation](#after-sm
 
 ### Mac Instructions
 
-- For MacOS the instrcutions are more straightforward and can be done by the user without admin access. To do so, see: [SmallStep Mac Instructions](https://smallstep.com/docs/step-cli/installation/#macos).
-- **Please Note** Homebrew will need to be installed first. There is a link to install it at the link above. It is the first step before installing Step. 
+For USDA Intune managed Macs:
+- If you have previously installed SmallStep via Homebrew or Mise, be sure that it is uninstalled first prior to downloading via Company Store. If you are unable to uninstall this yourself, please contact your local IT for assistance. 
+- Install SmallStep CLI via the InTune Company Store. If issues with your SmallStep download arise, please contact your local IT.
 
 Once your Step installation is complete, see [After Step Installation](#after-small-step-installation).
 
