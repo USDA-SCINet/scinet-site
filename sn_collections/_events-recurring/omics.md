@@ -24,6 +24,9 @@ sessions:
     date: 2026-12-10
     time: 2-3pm ET
     presenter: "John Driver, Ph.D"
+    materials:
+      - text: webinar recording
+        url: https://usdagcc-my.sharepoint.com/:v:/g/personal/george_liu_usda_gov/cQr22B2npaK7R5W2JvzfS-jhEgUDDekhiwYm18TZvUmFF1R1Ew
   - session:
     title: "Metagenome and Genome Assembly of Ruminant Microbial Communities Using Long-Read Sequencing Data"
     date: 2026-11-12
