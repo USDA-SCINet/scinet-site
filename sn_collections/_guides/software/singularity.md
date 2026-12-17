@@ -199,9 +199,9 @@ exit
 ```
 
 ## BioContainers
-[BioContainers](https://biocontainers.pro/) is a way to use BioConda packages without having to deal with conda environments.
+[BioContainers](https://github.com/BioContainers) is a way to use BioConda packages without having to deal with conda environments.
 
-All packages available via BioConda channel are automatically containerized and available through the [BioContainers registry](https://biocontainers.pro/registry).
+All packages available via BioConda channel are automatically containerized.
 
 Users need to simply search for the package they need to use and follow the instructions for links to the container images. These images are hosted in multiple registries, including:
 - [Quay](https://quay.io/)
@@ -210,7 +210,7 @@ Users need to simply search for the package they need to use and follow the inst
 On Linux based clusters like Ceres and Atlas, use Apptainer to work with these images.
 
 ### Example
-For example, to run [minimap2](https://biocontainers.pro/tools/minimap2):
+For example, to run [minimap2](https://github.com/lh3/minimap2):
 ```bash
 module load apptainer
 apptainer run https://depot.galaxyproject.org/singularity/minimap2:2.28--h577a1d6_4 minimap2
